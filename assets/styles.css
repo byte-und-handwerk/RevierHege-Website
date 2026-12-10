@@ -1100,11 +1100,13 @@ blockquote {
 .legal-content a {
   color: var(--forest);
   font-weight: 720;
+  overflow-wrap: anywhere;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.legal-content ul {
+.legal-content ul,
+.legal-content ol {
   padding-left: 20px;
 }
 

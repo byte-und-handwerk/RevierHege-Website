@@ -46,13 +46,13 @@
 
           <section id="in-der-app">
             <h2>1. In der App</h2>
-            <p>Im Profil steht „Konto löschen“. Dasselbe gibt es in diesen Ansichten:</p>
+            <p>Öffne dein Profil und tippe auf „Konto löschen“. Auch in diesen Ansichten findest du einen Knopf dafür:</p>
             <ul>
               <li>„Registrierung abschließen“ und „E-Mail bestätigen“, jeweils unter „Abmelden“: Dort besteht noch kein Profil.</li>
               <li>„Nicht mehr Mitglied“, „Anfrage abgelehnt“ und „Revier gelöscht“: Dort besteht ein Profil, aber kein Zugang zum Revier.</li>
-              <li>Der Wartebildschirm, wenn die Freigabe durch den Admin noch aussteht: „Anfrage zurückziehen und Konto löschen“, in beiden Apps.</li>
+              <li>Auf dem Wartebildschirm, solange die Freigabe durch den Admin aussteht, heißt der Knopf anders: „Anfrage zurückziehen und Konto löschen“, in beiden Apps.</li>
             </ul>
-            <p>Vor dem Löschen meldest du dich noch einmal an. Welcher Weg gilt, hängt vom Konto ab: Ist Apple mit dem Konto verbunden, bestätigst du mit Apple. Sonst bestätigst du mit Google, wenn Google verbunden ist, und sonst mit dem Passwort. Das gilt auch für Admins. Meldest du dich mit einem anderen Apple- oder Google-Konto an, wird nichts gelöscht.</p>
+            <p>Vor dem Löschen meldest du dich noch einmal an. Welcher Weg gilt, hängt vom Konto ab: Ist Apple mit dem Konto verbunden, bestätigst du mit Apple, auch wenn Google ebenfalls verbunden ist. Ist nur Google verbunden, bestätigst du mit Google. Ist keines von beiden verbunden, gibst du dein Passwort ein. Das gilt auch für Admins. Meldest du dich mit einem anderen Apple- oder Google-Konto an, wird nichts gelöscht.</p>
             <p>Für die Löschung braucht die App eine Internetverbindung. Außerdem dürfen auf dem Gerät keine Änderungen mehr auf ihre Übertragung warten; die App weist darauf hin.</p>
           </section>
 
@@ -60,25 +60,31 @@
             <h2>2. Admins</h2>
             <p>Wer ein Revier verwaltet, wird bei „Konto löschen“ je nach Lage gefragt:</p>
             <ul>
-              <li>Gibt es freigegebene Mitglieder, fragt die App, was mit dem Revier geschehen soll: Du wählst unter „Nachfolger wählen“ ein Mitglied, das das Revier als Admin übernimmt. Danach wird dein Konto gelöscht.</li>
-              <li>Gibt es außer dir nur weitere Admins, kommt die normale Rückfrage wie bei einem Mitglied. Dein Konto wird gelöscht, und das Revier bleibt.</li>
-              <li>Bist du allein im Revier, fragt die App „Revier und Konto löschen?“. Zur Bestätigung gibst du den Namen des Reviers ein.</li>
+              <li>Gibt es freigegebene Mitglieder, auch wenn es weitere Admins gibt: Du wählst unter „Nachfolger wählen“ eines dieser Mitglieder aus. Es übernimmt das Revier als Admin. Zur Löschung meldest du dich dann wie in Abschnitt <a href="#in-der-app">1</a> noch einmal an.</li>
+              <li>Gibt es keine freigegebenen Mitglieder, aber weitere Admins: Es kommt die normale Rückfrage wie bei einem Mitglied. Dein Konto wird gelöscht, und das Revier bleibt.</li>
+              <li>Bist du allein im Revier: Die App fragt „Revier und Konto löschen?“. Zur Bestätigung gibst du den Namen des Reviers ein.</li>
             </ul>
           </section>
 
           <section id="ohne-konto">
             <h2>3. Ohne Konto ausprobieren</h2>
-            <p>Wer „Ohne Konto ausprobieren“ nutzt, hat kein Konto. Das Beispielrevier ruft die App nicht von Firebase ab. Auf dem Server liegt von dir nichts, und es gibt nichts zu löschen.</p>
+            <p>Beim Ausprobieren legt die App kein Konto für dich an. Das Beispielrevier liegt auf deinem Gerät. Wenn du RevierHege nur so ausprobiert hast, brauchst du kein Konto zu löschen.</p>
           </section>
 
           <section id="per-e-mail">
             <h2>4. Per E-Mail</h2>
-            <p>Wer die App nicht mehr installiert hat oder bei wem das Löschen in der App nicht klappt, beantragt die Löschung per E-Mail an <a href="mailto:dominik.baki@byteundhandwerk.de?subject=RevierHege%3A%20Konto%20l%C3%B6schen">dominik.baki@byteundhandwerk.de</a>, Betreff „RevierHege: Konto löschen“, mit der E-Mail-Adresse, unter der das Konto angelegt wurde. Wer sich mit Apple angemeldet und die E-Mail-Adresse verborgen hat, nennt die Weiterleitungsadresse von Apple; sie endet auf „privaterelay.appleid.com“. Wo sie steht, beschreibt Apple in der <a href="https://support.apple.com/de-de/105078" target="_blank" rel="noopener noreferrer">Hilfe zu „E-Mail-Adresse verbergen“</a>. Bei einem Admin-Konto kläre ich vorher, ob jemand das Revier übernimmt. Die Löschung bestätige ich per E-Mail. Bei diesem Weg kann ich die Verbindung zu Apple oder Google nicht trennen. Du entfernst sie dann selbst, siehe Abschnitt <a href="#apple-google">8</a>.</p>
+            <p>Du kannst die Löschung auch per E-Mail beantragen, wenn du die App nicht mehr installiert hast oder das Löschen in der App nicht klappt.</p>
+            <ol>
+              <li>Schreib mir an <a href="mailto:dominik.baki@byteundhandwerk.de?subject=RevierHege%3A%20Konto%20l%C3%B6schen">dominik.baki@byteundhandwerk.de</a> mit dem Betreff „RevierHege: Konto löschen“.</li>
+              <li>Nenne in der Nachricht die E-Mail-Adresse deines RevierHege-Kontos. Das ist eine Angabe im Text; du musst nicht von dieser Adresse aus schreiben.</li>
+              <li>Hast du dich mit Apple angemeldet und deine E-Mail-Adresse verborgen, nenne als Angabe die Weiterleitungsadresse von Apple. Sie endet auf „privaterelay.appleid.com“. Wo sie steht, beschreibt Apple in der <a href="https://support.apple.com/de-de/105078" target="_blank" rel="noopener noreferrer">Hilfe zu „E-Mail-Adresse verbergen“</a>.</li>
+            </ol>
+            <p>Bei einem Admin-Konto kläre ich vorher, ob jemand das Revier übernimmt. Die Löschung bestätige ich per E-Mail. Bei diesem Weg kann ich die Verbindung zu Apple oder Google nicht trennen. Du entfernst sie dann selbst, siehe Abschnitt <a href="#apple-google">8</a>.</p>
           </section>
 
           <section id="was-geloescht-wird">
             <h2>5. Was gelöscht wird</h2>
-            <p>Die App löscht das Anmeldekonto bei Firebase Authentication. Danach entfernt eine Cloud Function auf dem Server:</p>
+            <p>Wenn du dein Konto in der App löschst, wird zuerst dein Zugang zu RevierHege gelöscht. Danach werden diese Daten vom Server entfernt:</p>
             <ul>
               <li>das Profil mit Name, E-Mail-Adresse, Rolle und Revierzuordnung, bei Admins einschließlich der Kennung für Push-Benachrichtigungen,</li>
               <li>deine Beitrittsanfragen.</li>
@@ -98,8 +104,15 @@
 
           <section id="apple-google">
             <h2>8. Apple und Google</h2>
-            <p>Bei einem Konto mit Apple widerruft die App den Zugang bei Apple, bevor sie das Konto löscht. Gelingt das nicht, wird nichts gelöscht, und du kannst es erneut versuchen.</p>
-            <p>Wird das Konto mit Google bestätigt, versucht die iOS-App nach dem Löschen, die Verbindung zu Google zu trennen, höchstens 10 Sekunden lang; ein Fehler bleibt ohne Hinweis. Die Android-App trennt sie derzeit nicht. Dasselbe gilt auf beiden Systemen für ein Konto, das mit Apple und mit Google verbunden war und über Apple gelöscht wurde. In diesen Fällen kann RevierHege weiter in den Einstellungen deines Google-Kontos stehen; das prüfst du selbst. Wie du die Verbindung dort selbst entfernst, beschreibt Google in der <a href="https://support.google.com/accounts/answer/13533235" target="_blank" rel="noopener noreferrer">Hilfe zu verknüpften Apps</a>. Die Verbindung zu Apple entfernst du laut Apple in der <a href="https://support.apple.com/de-de/102571" target="_blank" rel="noopener noreferrer">Hilfe zu „Mit Apple anmelden“</a>. Beides gilt auch, wenn du die Löschung per E-Mail beantragt hast.</p>
+            <p>Bei einem Konto mit Apple widerruft die App den Zugang bei Apple, bevor sie das Konto löscht. Gelingt das nicht, wird nichts gelöscht, und du kannst es erneut versuchen. Das gilt nur für die Löschung in der App. Hast du die Löschung per E-Mail beantragt, bleibt eine Verbindung zu Apple bestehen, bis du sie selbst entfernst. Das geht laut Apple in der <a href="https://support.apple.com/de-de/102571" target="_blank" rel="noopener noreferrer">Hilfe zu „Mit Apple anmelden“</a>.</p>
+            <p>Bei Google kann RevierHege nach der Löschung weiter in den Einstellungen deines Google-Kontos stehen:</p>
+            <ul>
+              <li>wenn du in der Android-App löschst, denn sie trennt die Verbindung derzeit nicht,</li>
+              <li>wenn du in der iOS-App mit Google bestätigst und das Trennen nicht gelingt: Die App versucht es höchstens 10 Sekunden lang, ein Fehler bleibt ohne Hinweis,</li>
+              <li>wenn dein Konto mit Apple und mit Google verbunden war und du die Löschung mit Apple bestätigt hast, auf beiden Systemen,</li>
+              <li>wenn du die Löschung per E-Mail beantragt hast.</li>
+            </ul>
+            <p>In diesen Fällen prüfst du das selbst. Wie du die Verbindung dort entfernst, beschreibt Google in der <a href="https://support.google.com/accounts/answer/13533235" target="_blank" rel="noopener noreferrer">Hilfe zu verknüpften Apps</a>.</p>
           </section>
 
           <section id="weitere-rechte">
