@@ -1077,6 +1077,7 @@ blockquote {
 
 .legal-content section {
   padding: 30px 0;
+  scroll-margin-top: 88px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -1099,11 +1100,13 @@ blockquote {
 .legal-content a {
   color: var(--forest);
   font-weight: 720;
+  overflow-wrap: anywhere;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.legal-content ul {
+.legal-content ul,
+.legal-content ol {
   padding-left: 20px;
 }
 
