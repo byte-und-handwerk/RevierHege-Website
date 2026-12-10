@@ -1077,6 +1077,7 @@ blockquote {
 
 .legal-content section {
   padding: 30px 0;
+  scroll-margin-top: 88px;
   border-bottom: 1px solid var(--line);
 }
 
