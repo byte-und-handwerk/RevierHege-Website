@@ -30,82 +30,227 @@
       <div class="legal-main">
         <article class="legal-content">
           <a class="legal-back" href="index.html">← Zur RevierHege-Startseite</a>
-          <p class="legal-notice"><strong>Stand: 26. August 2026.</strong> Diese Fassung basiert auf dem dokumentierten MVP mit Firebase Authentication, Cloud Firestore, Revierzuordnung und optionaler Standortnutzung. Vor einer erneuten öffentlichen App-Veröffentlichung ist ein Abgleich mit dem dann ausgelieferten Funktionsumfang erforderlich.</p>
+          <p class="legal-notice"><strong>Stand: 19. Dezember 2026.</strong> Diese Hinweise beschreiben die iOS-App ab Build 23 und die Android-Beta ab Version 1.0.12 (13). Wo sich beide Apps unterscheiden, steht es dabei.</p>
 
-          <section>
+          <ul>
+            <li><a href="#verantwortlicher">1. Verantwortlicher</a></li>
+            <li><a href="#daten-und-zwecke">2. Verarbeitete Daten und Zwecke</a></li>
+            <li><a href="#rechtsgrundlagen">3. Rechtsgrundlagen</a></li>
+            <li><a href="#beispielrevier">4. Beispielrevier ohne Konto</a></li>
+            <li><a href="#anmeldung">5. Registrierung und Anmeldung</a></li>
+            <li><a href="#revier">6. Revierzuordnung und Sichtbarkeit</a></li>
+            <li><a href="#kirrungen">7. Revier-, Kirrungs- und Verlaufsdaten</a></li>
+            <li><a href="#standort">8. Standortdaten</a></li>
+            <li><a href="#karten">9. Karten</a></li>
+            <li><a href="#push">10. Push-Benachrichtigungen</a></li>
+            <li><a href="#absturzberichte">11. Absturzberichte (iOS)</a></li>
+            <li><a href="#nutzungsstatistik">12. Nutzungsstatistik (iOS)</a></li>
+            <li><a href="#versionspruefung">13. Kennung der Installation und Versionsprüfung (iOS)</a></li>
+            <li><a href="#firebase">14. Firebase-Dienste</a></li>
+            <li><a href="#geraet">15. Daten auf dem Gerät und Sicherungen</a></li>
+            <li><a href="#support">16. Support und Kontakt</a></li>
+            <li><a href="#speicherdauer">17. Speicherdauer und Löschung</a></li>
+            <li><a href="#datenuebermittlung">18. Internationale Datenübermittlungen</a></li>
+            <li><a href="#rechte">19. Rechte betroffener Personen</a></li>
+            <li><a href="#aktualisierung">20. Aktualisierung</a></li>
+          </ul>
+
+          <section id="verantwortlicher">
             <h2>1. Verantwortlicher</h2>
             <p>Dominik Baki<br>byte &amp; Handwerk<br>Alsenweg 64<br>68305 Mannheim<br>Deutschland</p>
             <p>E-Mail: <a href="mailto:dominik.baki@byteundhandwerk.de">dominik.baki@byteundhandwerk.de</a><br>Telefon: <a href="tel:+4962143755044">0621 437 550 44</a></p>
           </section>
 
-          <section>
+          <section id="daten-und-zwecke">
             <h2>2. Verarbeitete Daten und Zwecke</h2>
             <p>Im Rahmen der App können insbesondere folgende Daten verarbeitet werden:</p>
             <ul>
               <li>Bestands- und Kontaktdaten wie Name und E-Mail-Adresse.</li>
               <li>Kontodaten, Nutzerrolle, Freigabestatus und Revierzuordnung.</li>
-              <li>Inhaltsdaten zu Kirrungen, Status, Notizen und Historieneinträgen.</li>
+              <li>Inhaltsdaten zu Kirrungen, darunter ihr Ort auf der Karte, Status, Notizen und Einträge im Logbuch.</li>
               <li>Technische Nutzungs- und Protokolldaten zur Bereitstellung und Absicherung der App.</li>
               <li>Standortdaten, wenn die Standortfunktion aktiv freigegeben und genutzt wird.</li>
+              <li>Abrufe von Kartenbildern bei Kartenanbietern.</li>
+              <li>Kennungen für Push-Benachrichtigungen bei Admins eines Reviers.</li>
+              <li>In der iOS-App: Absturzberichte, eine Kennung der Installation und, nach Zustimmung, Daten zur Nutzung der App.</li>
               <li>Angaben aus Supportanfragen.</li>
             </ul>
-            <p>Die Verarbeitung dient der Bereitstellung der App, der Anmeldung, der geregelten Zusammenarbeit innerhalb einer Reviergruppe, der Synchronisation von Revierdaten, der Sicherheit sowie der Bearbeitung von Supportanfragen.</p>
+            <p>Die Verarbeitung dient der Bereitstellung der App, der Anmeldung, der geregelten Zusammenarbeit innerhalb einer Reviergruppe, der Synchronisation von Revierdaten, der Sicherheit sowie der Bearbeitung von Supportanfragen. In der iOS-App dient sie außerdem der Suche nach Fehlern, der Prüfung, ob ein Update nötig ist, und, nach Zustimmung, der Auswertung der Nutzung. Die Abschnitte 4 bis 16 beschreiben die einzelnen Vorgänge.</p>
+            <p>Bei jeder Verbindung zu einem der genannten Onlinedienste wird technisch bedingt die IP-Adresse übertragen.</p>
           </section>
 
-          <section>
+          <section id="rechtsgrundlagen">
             <h2>3. Rechtsgrundlagen</h2>
             <p>Die Verarbeitung erfolgt je nach Zweck auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO zur Bereitstellung der vereinbarten App-Funktionen, Art. 6 Abs. 1 lit. a DSGVO bei einwilligungsabhängigen Funktionen wie dem Standortzugriff sowie Art. 6 Abs. 1 lit. f DSGVO für Sicherheit, Missbrauchsschutz und technische Stabilität.</p>
           </section>
 
-          <section>
-            <h2>4. Registrierung und Revierzuordnung</h2>
-            <p>Für die Nutzung ist ein Nutzerkonto erforderlich. Dabei werden insbesondere Name, E-Mail-Adresse und Authentifizierungsdaten verarbeitet. Nutzer können ein Revier anlegen oder über eine Revier-ID eine Mitgliedsanfrage stellen. Administratoren können Anfragen freigeben oder ablehnen und Rollen verwalten.</p>
-            <p>Nutzerprofile sind nicht öffentlich im Internet sichtbar. Die Sichtbarkeit innerhalb der App ist auf den jeweils freigegebenen Revierkontext begrenzt.</p>
+          <section id="beispielrevier">
+            <h2>4. Beispielrevier ohne Konto</h2>
+            <p>Die App lässt sich ohne Nutzerkonto ausprobieren. Dafür gibt es ein Beispielrevier mit erfundenen Kirrungen. Es liegt auf dem Gerät und lässt sich nicht ändern. Name und E-Mail-Adresse werden dafür nicht abgefragt, und es entsteht kein Nutzerkonto.</p>
+            <p>Auch ohne Konto nimmt die App Verbindungen zu Diensten auf: Die Karte lädt Kartenbilder (Abschnitt <a href="#karten">9</a>). In der iOS-App kommen die Vorgänge aus den Abschnitten <a href="#absturzberichte">11</a>, <a href="#nutzungsstatistik">12</a> und <a href="#versionspruefung">13</a> dazu.</p>
           </section>
 
-          <section>
-            <h2>5. Revier-, Kirrungs- und Verlaufsdaten</h2>
+          <section id="anmeldung">
+            <h2>5. Registrierung und Anmeldung</h2>
+            <p>Um ein Revier anzulegen oder einem Revier beizutreten, ist ein Nutzerkonto erforderlich. Dabei werden insbesondere Name, E-Mail-Adresse und Authentifizierungsdaten verarbeitet. Die Anmeldung läuft über Firebase Authentication, einen Dienst von Google (Abschnitt <a href="#firebase">14</a>). Jedes Konto erhält dort eine Nutzerkennung. Zur Wahl stehen drei Wege:</p>
+            <ul>
+              <li><strong>E-Mail und Passwort:</strong> E-Mail-Adresse und Passwort gehen an Firebase Authentication. Firebase verschickt E-Mails, um die Adresse zu bestätigen und um auf Wunsch das Passwort zurückzusetzen.</li>
+              <li><strong>Google:</strong> Firebase Authentication erhält von Google die E-Mail-Adresse, den Namen, eine Kennung des Google-Kontos und die Adresse des Profilbilds. RevierHege zeigt das Profilbild nicht an. Für die Anmeldung in der iOS-App verwendet RevierHege ein Programmpaket von Google. Google nennt dafür als weitere mögliche Daten Telefonnummer, ungefähren Standort, Gerätekennung und Nutzungsdaten. RevierHege fragt diese Angaben nicht ab; ob Google sie bei der Anmeldung erhebt, ist nicht bekannt.</li>
+              <li><strong>Apple:</strong> RevierHege fragt bei Apple nach Name und E-Mail-Adresse. Laut Apple lässt sich der Name vor der Weitergabe ändern und die E-Mail-Adresse verbergen. Ist sie verborgen, erhält RevierHege eine Weiterleitungsadresse von Apple. Den Namen übermittelt Apple nur beim ersten Mal. In der Android-App öffnet sich die Anmeldung bei Apple im Browser und läuft über Firebase.</li>
+            </ul>
+            <p>Gibt es zu einer E-Mail-Adresse schon ein Konto, kann die Anmeldung mit Google oder Apple mit diesem Konto verbunden werden.</p>
+            <p>Das Nutzerprofil und die Anfrage an ein Revier oder das neue Revier entstehen erst, wenn die E-Mail-Adresse bestätigt ist. Bis dahin merkt sich die App den eingegebenen Namen und den Revier-Code oder Reviernamen auf dem Gerät. Das Passwort merkt sie sich dort nicht.</p>
+            <p>Firebase Authentication verarbeitet laut Google außerdem IP-Adressen und Angaben zum verwendeten Programm, um Missbrauch bei der Anmeldung zu verhindern.</p>
+            <p>Weitere Informationen enthalten die Hinweise von <a href="https://www.apple.com/legal/privacy/data/de/sign-in-with-apple/" target="_blank" rel="noopener noreferrer">Apple zu „Mit Apple anmelden“</a> und die <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</p>
+          </section>
+
+          <section id="revier">
+            <h2>6. Revierzuordnung und Sichtbarkeit</h2>
+            <p>Nutzer können ein Revier anlegen oder über einen Revier-Code eine Mitgliedsanfrage stellen, also den Beitritt beantragen. Administratoren, in der App „Admins“ genannt, können Anfragen freigeben oder ablehnen und Mitglieder entfernen. Wenn sie ihr Konto löschen, können sie das Revier an ein Mitglied übergeben.</p>
+            <p>Gespeichert werden:</p>
+            <ul>
+              <li><strong>Profil:</strong> Name, E-Mail-Adresse, Revier, Rolle, Freigabestatus und Zeitpunkt der Erstellung, bei Admins zusätzlich Angaben für Push-Benachrichtigungen (Abschnitt <a href="#push">10</a>).</li>
+              <li><strong>Mitgliedsanfrage:</strong> Name, E-Mail-Adresse, Nutzerkennung, Revier-Code, Status und Zeitpunkt, nach der Entscheidung auch deren Zeitpunkt und die Nutzerkennung des Admins.</li>
+              <li><strong>Revier:</strong> Name, Revier-Code, Zeitpunkt der Erstellung und die Nutzerkennung der Person, die es angelegt hat.</li>
+            </ul>
+            <p>Nutzerprofile sind nicht öffentlich im Internet sichtbar. Innerhalb der App gilt:</p>
+            <ul>
+              <li>Freigegebene Mitglieder eines Reviers sehen Name, E-Mail-Adresse und Rolle der anderen Mitglieder. Die Zugriffsregeln der Datenbank erlauben ihnen, auch die übrigen Angaben in diesen Profilen abzurufen.</li>
+              <li>Admins eines Reviers sehen Name, E-Mail-Adresse und Zeitpunkt einer Mitgliedsanfrage, bevor sie entscheiden.</li>
+              <li>Wer angemeldet ist und den Revier-Code kennt, kann die gespeicherten Angaben zum Revier abrufen, aber keine Kirrungen und keine Mitglieder.</li>
+            </ul>
+            <p>Wird ein Mitglied aus dem Revier entfernt, bleibt sein Profil ohne Revier gespeichert, bis das Konto gelöscht wird.</p>
+          </section>
+
+          <section id="kirrungen">
+            <h2>7. Revier-, Kirrungs- und Verlaufsdaten</h2>
             <p>Die App verarbeitet Kirrungsstandorte, Statusinformationen, Notizen und Historieneinträge, damit berechtigte Mitglieder derselben Reviergruppe einen gemeinsamen aktuellen Stand erhalten. Die Daten werden revierbezogen getrennt.</p>
+            <ul>
+              <li><strong>Kirrung:</strong> Name, Ort auf der Karte, Status, Notiz, Kontrollintervall, Zeitpunkt der letzten Beschickung und der letzten Kontrolle sowie Name und Nutzerkennung der Person, die zuletzt etwas geändert hat. Den Ort wählt ein Mitglied auf der Karte aus.</li>
+              <li><strong>Logbuch (Historie):</strong> Aktion, Zeitpunkt, Name und Nutzerkennung, bei Beschickungen auch Menge, Einheit und Art des Futters. Daraus geht hervor, wer wann an welcher Kirrung etwas eingetragen hat. Alle freigegebenen Mitglieder des Reviers können das Logbuch lesen.</li>
+              <li><strong>Bestätigungen über Änderungen:</strong> Nutzerkennung, Art und Zeitpunkt der Änderung, bei geänderten Namen und Notizen auch der Text. Sie helfen, Änderungen abzugleichen, die ohne Internetverbindung entstanden sind.</li>
+            </ul>
+            <p>Notizen sind freie Texte. Sie können Angaben zu Personen enthalten, wenn jemand sie einträgt.</p>
+            <p>Wird eine Kirrung in der App gelöscht, zeigt die App sie nicht mehr an. In der Datenbank bleiben die Kirrung und ihr Logbuch gespeichert, solange das Revier besteht.</p>
             <p>Historieneinträge können aus Gründen der Nachvollziehbarkeit innerhalb des Reviers erhalten bleiben, soweit dies für die gemeinsame Dokumentation erforderlich ist und keine vorrangigen Löschpflichten bestehen.</p>
           </section>
 
-          <section>
-            <h2>6. Standortdaten</h2>
-            <p>Die App kann mit ausdrücklicher Gerätefreigabe auf den aktuellen Standort zugreifen. Die Funktion dient der Orientierung auf der Revierkarte und dem leichteren Anlegen neuer Kirrungen.</p>
-            <p>Der Live-Standort wird nicht als Bewegungsprofil im Backend gespeichert. Es findet kein Hintergrund-Tracking statt. Die Berechtigung kann jederzeit in den Geräteeinstellungen widerrufen werden.</p>
+          <section id="standort">
+            <h2>8. Standortdaten</h2>
+            <p>Die App kann mit ausdrücklicher Gerätefreigabe auf den aktuellen Standort zugreifen. Die Funktion dient der Orientierung auf der Revierkarte und dem leichteren Anlegen neuer Kirrungen. Angezeigt wird der Standort in der iOS-App von der Kartenansicht von Apple, in der Android-App von der Karte von Google.</p>
+            <p>RevierHege speichert den Standort des Geräts nicht in der Datenbank und erstellt daraus kein Bewegungsprofil. Es findet kein Hintergrund-Tracking statt. Die Berechtigung kann jederzeit in den Geräteeinstellungen widerrufen werden.</p>
+            <p>Ist der Standort freigegeben, kann die Karte auf die Umgebung des Geräts ausgerichtet werden. Dann werden Kartenbilder für diese Gegend geladen, und der Kartenanbieter kann daraus schließen, wo das Gerät etwa ist (Abschnitt <a href="#karten">9</a>). Den zuletzt gezeigten Kartenausschnitt merkt sich die App auf dem Gerät.</p>
+            <p>Davon zu unterscheiden ist der Ort einer Kirrung. Er wird auf der Karte ausgewählt und in der Datenbank gespeichert, auch ohne Standortfreigabe (Abschnitt <a href="#kirrungen">7</a>).</p>
           </section>
 
-          <section>
-            <h2>7. Firebase-Dienste</h2>
-            <p>Für Authentifizierung und Datensynchronisation werden Firebase Authentication und Cloud Firestore eingesetzt. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
-            <p>Cloud Firestore wird für Nutzerprofile, Revierdaten, Kirrungen, Status, Notizen und Historie verwendet. Nach der dokumentierten Projektkonfiguration werden Firestore-Daten in der europäischen Multi-Region <code>eur3</code> gespeichert. Firebase Authentication kann eine Verarbeitung in den USA beinhalten.</p>
+          <section id="karten">
+            <h2>9. Karten</h2>
+            <p>Karten bestehen aus Kartendaten, die beim Anzeigen aus dem Internet geladen werden. Das geschieht auch ohne Konto im Beispielrevier. Der jeweilige Anbieter erhält dabei die IP-Adresse und die Angabe, welcher Kartenausschnitt in welcher Zoomstufe gebraucht wird.</p>
+            <ul>
+              <li><strong>iOS-App, Standardkarte:</strong> Die Kartenbilder kommen von der OpenStreetMap Foundation. Die App übermittelt dabei zusätzlich ihren Namen, ihre Versionsnummer und die Adresse dieser Website. Nach Angaben der Stiftung kommen die Kartenbilder über ein weltweites Netz von Servern. Zugriffsdaten verwendet die Stiftung für Betrieb, Sicherheit und Planung, zusammengefasst auch für Forschung und andere Zwecke. Wie lange sie Daten zu Kartenabrufen speichert, gibt sie nicht an. Weitere Informationen enthält die <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung der OpenStreetMap Foundation</a> (englisch).</li>
+              <li><strong>iOS-App, Satellitenansicht:</strong> Die Karte kommt von Apple. Weitere Informationen enthalten die <a href="https://www.apple.com/legal/privacy/data/de/apple-maps/" target="_blank" rel="noopener noreferrer">Hinweise von Apple zu Karten und Datenschutz</a>.</li>
+              <li><strong>Android-App:</strong> Alle Karten kommen von Google Maps. Das Programmpaket für die Karte erfasst laut Google außerdem Angaben zu Gerät und Betriebssystem, eine Kennung und Absturzdaten, je nach Einstellung auch die Bedienung der Karte. Weitere Informationen enthalten die <a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure" target="_blank" rel="noopener noreferrer">Angaben von Google zum Programmpaket für Karten</a> (englisch) und die <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</li>
+            </ul>
+            <p>Die iOS-App speichert geladene Bilder der Standardkarte auf dem Gerät, damit sie nicht jedes Mal neu geladen werden. Sie entfernt diese Bilder beim Abmelden, beim Löschen des Kontos und beim Beenden des Beispielreviers.</p>
+          </section>
+
+          <section id="push">
+            <h2>10. Push-Benachrichtigungen</h2>
+            <p>Push-Benachrichtigungen sind Mitteilungen, die auch erscheinen, wenn die App geschlossen ist. RevierHege verschickt sie an die Admins eines Reviers, wenn eine neue Mitgliedsanfrage eingeht. Die Mitteilung enthält den Namen der anfragenden Person.</p>
+            <p>Damit die Mitteilung ankommt, speichert RevierHege im Profil des Admins eine Kennung für das Gerät, in der Android-App zusätzlich den Zeitpunkt der Registrierung. Der Versand läuft über Firebase Cloud Messaging von Google, bei der iOS-App zusätzlich über den Push-Dienst von Apple. Dabei gehen auch technische Angaben wie App-Version und Systemversion an Google.</p>
+            <ul>
+              <li><strong>iOS-App:</strong> Sie fragt Admins nach der Erlaubnis für Mitteilungen. Erst mit der Erlaubnis wird das Gerät registriert.</li>
+              <li><strong>Android-App:</strong> Sie registriert das Gerät, sobald ein Admin angemeldet ist. Die Erlaubnis für Mitteilungen entscheidet, ob sie angezeigt werden.</li>
+            </ul>
+            <p>Die Erlaubnis lässt sich in den Geräteeinstellungen ändern. Beim Abmelden löscht die App die Kennung aus dem Profil und meldet das Gerät bei Firebase ab. Fehlt dabei die Internetverbindung oder dauert der Vorgang zu lange, kann die Kennung im Profil stehen bleiben; die Abmeldung bei Firebase holt die App nach. Bei der Android-App bleibt der Zeitpunkt der Registrierung bis zum Löschen des Kontos gespeichert.</p>
+          </section>
+
+          <section id="absturzberichte">
+            <h2>11. Absturzberichte (iOS)</h2>
+            <p>Die iOS-App verwendet Firebase Crashlytics von Google, um Fehler zu finden. Die Android-App enthält diesen Dienst nicht. Crashlytics ist nach der Installation eingeschaltet.</p>
+            <ul>
+              <li><strong>Absturzbericht:</strong> Stürzt die App ab, entsteht ein Bericht. Er enthält die Stelle im Programm, eine Fehlermeldung, den Zeitpunkt, Gerätemodell, Angaben zu Speicher und Systemversion, die App-Version und zufällige Kennungen für Installation und Sitzung.</li>
+              <li><strong>Meldung zur Fehlersuche:</strong> Beim Start und beim Wiederöffnen nach mehr als 30 Minuten Pause sendet die App Gerätemodell, Systemversion, App-Version, Land, Sprache, Zeitzone und zufällige Kennungen für Installation und Sitzung.</li>
+            </ul>
+            <p>RevierHege gibt den Berichten keine Namen, E-Mail-Adressen oder Nutzerkennungen mit. Es ist nicht ausgeschlossen, dass eine Fehlermeldung die Kennung eines Kontos oder Reviers enthält.</p>
+            <p>Beides lässt sich mit dem Schalter „Absturzberichte senden“ ausschalten. Er steht im Profil unter „Einstellungen“ und gilt für das jeweilige Gerät. Ohne Konto ist er über das Beispielrevier erreichbar. Noch nicht gesendete Berichte verwirft die App dann. Laut Firebase wirkt die Änderung vollständig ab dem nächsten Start der App. Nach einer Neuinstallation ist der Schalter wieder eingeschaltet.</p>
+            <p>Google speichert Absturzberichte und die zugehörigen Kennungen nach eigenen Angaben 90 Tage und beginnt danach mit der Löschung.</p>
+          </section>
+
+          <section id="nutzungsstatistik">
+            <h2>12. Nutzungsstatistik (iOS)</h2>
+            <p>Die iOS-App kann Nutzungsdaten an Google Analytics für Firebase senden. Die Daten sollen helfen, die App zu verbessern. Die Android-App enthält diesen Dienst nicht. Die App fragt nach der Einführung einmal nach der Zustimmung. Ohne Zustimmung bleibt die Nutzungsstatistik ausgeschaltet.</p>
+            <p>Nach der Zustimmung werden erfasst: der erste Start, Sitzungen und ihre Dauer, aufgerufene Bildschirme, Gerätemodell, Systemversion, eine zufällige Kennung der App-Installation und die ungefähre Region bis zur Stadt. Die Region leitet Google aus der IP-Adresse ab. Bei Nutzern in der EU verwirft Google die IP-Adresse nach eigenen Angaben danach. Name, E-Mail-Adresse, Revier und Kirrungen sendet RevierHege dabei nicht mit, auch keine Nutzerkennung. Die Werbe-Kennung des Geräts verwendet RevierHege nicht, und Einwilligungen für Werbezwecke sind ausgeschaltet.</p>
+            <p>Die Zustimmung lässt sich jederzeit mit dem Schalter „Nutzungsdaten senden“ im Profil unter „Einstellungen“ zurücknehmen, ohne Konto über das Beispielrevier. Die Wahl gilt für das jeweilige Gerät. Die App beendet dann die Erfassung, löscht die Statistikdaten auf dem Gerät und setzt die Kennung zurück. Bereits gesendete Daten bleiben bei Google bis zum Ende der Aufbewahrung.</p>
+            <p>Die Aufbewahrung ist auf 2 Monate eingestellt. Das gilt für Daten zu einzelnen Nutzern und Ereignissen; zusammengefasste Standardberichte sind laut Google davon nicht betroffen.</p>
+          </section>
+
+          <section id="versionspruefung">
+            <h2>13. Kennung der Installation und Versionsprüfung (iOS)</h2>
+            <p>Firebase vergibt für die Installation der iOS-App eine zufällige Kennung. Die App meldet sie regelmäßig bei Google an. Dabei gehen auch Gerätemodell und Systemversion an Google.</p>
+            <p>Beim Öffnen prüft die iOS-App außerdem, ob ein Update nötig ist. Dafür ruft sie über Firebase Remote Config von Google die älteste noch unterstützte Version ab. Gesendet werden die Kennung der Installation, App-Version, Systemversion, Sprache, Land und Zeitzone. Das Land stammt aus den Geräteeinstellungen. In der Regel geschieht ein neuer Abruf höchstens alle 12 Stunden, nach einem Update oder einer Änderung der Gerätesprache auch früher. Ist die installierte Version zu alt, fordert die App beim Start zum Update auf und lässt sich bis dahin nicht weiter nutzen.</p>
+            <p>Beides geschieht auch ohne Konto, schon vor der Frage nach der Nutzungsstatistik und unabhängig von den Schaltern aus den Abschnitten <a href="#absturzberichte">11</a> und <a href="#nutzungsstatistik">12</a>. Einen eigenen Schalter dafür gibt es nicht.</p>
+            <p>Das Löschen des Nutzerkontos löscht die Kennung bei Google nicht. Laut Google wird eine Kennung nach 270 Tagen ohne Nutzung gelöscht; zugehörige Daten werden danach innerhalb von 180 Tagen entfernt.</p>
+            <p>Die Android-App ruft keine Mindestversion ab. Sie verwendet eine Kennung der Installation für die Push-Benachrichtigungen an Admins (Abschnitt <a href="#push">10</a>).</p>
+          </section>
+
+          <section id="firebase">
+            <h2>14. Firebase-Dienste</h2>
+            <p>Für Authentifizierung und Datensynchronisation werden Firebase Authentication und Cloud Firestore eingesetzt. Dazu kommen Cloud Functions und Firebase Cloud Messaging, in der iOS-App außerdem Crashlytics, Google Analytics für Firebase und Remote Config. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
+            <ul>
+              <li><strong>Cloud Firestore</strong> ist die Datenbank der App. Sie wird für Nutzerprofile, Mitgliedsanfragen, Revierdaten, Kirrungen, Status, Notizen und Historie verwendet. Nach der dokumentierten Projektkonfiguration werden Firestore-Daten in der europäischen Multi-Region <code>eur3</code> gespeichert.</li>
+              <li><strong>Firebase Authentication</strong> verwaltet die Anmeldung. Google verarbeitet diese Daten nach eigenen Angaben ausschließlich in den USA.</li>
+              <li><strong>Cloud Functions</strong> sind kleine Programme auf Servern von Google. Eines verschickt die Push-Benachrichtigungen an Admins. Ein anderes entfernt nach dem Löschen eines Kontos die zugehörigen Daten (Abschnitt <a href="#speicherdauer">17</a>). Beide laufen in der Google-Region <code>europe-west1</code>. Sie schreiben Protokolle mit Kennungen von Nutzern und Revieren, Zahlen und Fehlermeldungen.</li>
+              <li><strong>Cloud Messaging, Crashlytics und Remote Config</strong> sind laut Google weltweite Dienste. Google kann Daten dabei an jedem Ort verarbeiten, an dem Google oder seine Auftragnehmer Einrichtungen betreiben.</li>
+            </ul>
             <p>Weitere Informationen enthalten die <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Datenschutz- und Sicherheitsinformationen von Firebase</a> sowie die <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</p>
           </section>
 
-          <section>
-            <h2>8. Support und Kontakt</h2>
-            <p>Bei Supportanfragen können Name, E-Mail-Adresse, Revier-ID, Nutzerrolle, App- und Build-Version sowie die mitgeteilten Inhalte verarbeitet werden. Die Daten dienen ausschließlich der Bearbeitung der jeweiligen Anfrage und der Fehleranalyse.</p>
+          <section id="geraet">
+            <h2>15. Daten auf dem Gerät und Sicherungen</h2>
+            <p>Damit die App ohne Internetverbindung nutzbar ist, speichert sie auf dem Gerät das eigene Profil, Kirrungen, Logbuch und noch nicht übertragene Änderungen. Dazu kommen Einstellungen wie das Erscheinungsbild und der zuletzt gezeigte Kartenausschnitt.</p>
+            <p>Ist am Gerät eine Sicherung eingerichtet, können Teile davon in diese Sicherung gelangen:</p>
+            <ul>
+              <li><strong>iOS-App, Sicherung in iCloud oder auf einem Computer:</strong> Kartenausschnitt und Kartenart, Erscheinungsbild, Merker zu Einführung und Beispielrevier, die zuletzt abgerufene Mindestversion und bei einer noch nicht abgeschlossenen Registrierung Name und Revier-Code oder Reviername. Die Offline-Daten mit Profil, Kirrungen und Logbuch hat die App von der Sicherung ausgenommen.</li>
+              <li><strong>Android-App, Sicherung bei Google oder Übertragung auf ein neues Gerät:</strong> das Erscheinungsbild und die Angabe, ob die Einführung schon gezeigt wurde. Sicherungen früherer App-Versionen können mehr enthalten, etwa Angaben aus einer noch nicht abgeschlossenen Registrierung und den Kartenausschnitt.</li>
+            </ul>
           </section>
 
-          <section>
-            <h2>9. Speicherdauer und Löschung</h2>
+          <section id="support">
+            <h2>16. Support und Kontakt</h2>
+            <p>Bei Supportanfragen können Name, E-Mail-Adresse, Reviername, Revier-Code, Nutzerrolle, App- und Build-Version sowie die mitgeteilten Inhalte verarbeitet werden. Die Daten dienen ausschließlich der Bearbeitung der jeweiligen Anfrage und der Fehleranalyse.</p>
+            <p>Die Support-Funktion der App öffnet einen Entwurf im E-Mail-Programm des Geräts. Er lässt sich vor dem Absenden lesen und ändern. Die App verschickt ihn nicht selbst. Empfänger ist ein Postfach des Verantwortlichen bei Outlook.com, einem Dienst von Microsoft.</p>
+            <p>Der Entwurf kann eine technische Diagnose enthalten: Gerätemodell, Systemversion, Installationsquelle, Kennung der App und Ergebnisse von Funktionsprüfungen. In der iOS-App steht sie im Entwurf, wenn sie in der Diagnoseansicht an den Support gesendet wird. In der Android-App steht sie immer im Entwurf.</p>
+            <p>Die Links „Datenschutz“ und „Impressum“ in der App öffnen diese Website. Welche Daten dabei anfallen, steht in den <a href="datenschutz.html">Datenschutzhinweisen der Website</a>.</p>
+          </section>
+
+          <section id="speicherdauer">
+            <h2>17. Speicherdauer und Löschung</h2>
             <p>Personenbezogene Daten werden nur so lange gespeichert, wie sie für die jeweiligen Zwecke benötigt werden oder gesetzliche Aufbewahrungspflichten bestehen. Kontodaten werden grundsätzlich mit der Löschung des Nutzerkontos entfernt, soweit keine gesetzlichen Pflichten oder berechtigten Interessen entgegenstehen.</p>
+            <p>Wird ein Konto in der App gelöscht, gilt:</p>
+            <ul>
+              <li>Das Anmeldekonto, das Profil und die eigenen Mitgliedsanfragen werden gelöscht. Google entfernt Anmeldedaten nach eigenen Angaben innerhalb von 180 Tagen auch aus Sicherungen; IP-Adressen aus der Anmeldung speichert Google einige Wochen.</li>
+              <li>Kirrungen und Logbuch bleiben für das Revier gespeichert, solange es besteht. Name und Nutzerkennung bleiben in früheren Einträgen stehen.</li>
+              <li>Löscht ein Admin, der allein im Revier ist, Revier und Konto, werden auch das Revier, seine Kirrungen, das Logbuch und die Bestätigungen über Änderungen gelöscht. Es bleibt ein Eintrag mit dem Revier-Code und dem Zeitpunkt der Löschung. Offene Mitgliedsanfragen anderer werden abgelehnt und behalten die Nutzerkennung des Admins.</li>
+              <li>Auf dem Gerät entfernt die App die Offline-Daten des Kontos und den gemerkten Kartenausschnitt. Ein Zwischenspeicher für Serverdaten bleibt, bis die App vom Gerät gelöscht wird.</li>
+              <li>Absturzberichte, Nutzungsstatistik und die Kennung der Installation bei Google werden dadurch nicht gelöscht. Für sie gelten die Angaben in den Abschnitten <a href="#absturzberichte">11</a> bis <a href="#versionspruefung">13</a>.</li>
+            </ul>
             <p>Wie ein Konto gelöscht wird, in der App oder per E-Mail, und welche Daten danach erhalten bleiben, steht unter <a href="konto-loeschen.html">Konto löschen</a>.</p>
           </section>
 
-          <section>
-            <h2>10. Internationale Datenübermittlungen</h2>
+          <section id="datenuebermittlung">
+            <h2>18. Internationale Datenübermittlungen</h2>
             <p>Soweit eingesetzte Dienste Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, erfolgt dies nach Maßgabe der gesetzlichen Voraussetzungen, etwa auf Grundlage eines Angemessenheitsbeschlusses, des EU-US Data Privacy Framework oder geeigneter Garantien wie Standardvertragsklauseln.</p>
           </section>
 
-          <section>
-            <h2>11. Rechte betroffener Personen</h2>
+          <section id="rechte">
+            <h2>19. Rechte betroffener Personen</h2>
             <p>Betroffene Personen haben nach Maßgabe der gesetzlichen Voraussetzungen insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Einwilligungen können jederzeit mit Wirkung für die Zukunft widerrufen werden.</p>
             <p>Außerdem besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde. Zuständig ist insbesondere der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart.</p>
           </section>
 
-          <section>
-            <h2>12. Aktualisierung</h2>
+          <section id="aktualisierung">
+            <h2>20. Aktualisierung</h2>
             <p>Diese Datenschutzhinweise werden angepasst, wenn Funktionen, technische Dienste oder Verarbeitungszwecke geändert werden.</p>
           </section>
         </article>
