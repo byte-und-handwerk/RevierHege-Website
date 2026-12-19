@@ -75,7 +75,7 @@
               <li>Standortdaten, wenn die Standortfunktion aktiv freigegeben und genutzt wird.</li>
               <li>Abrufe von Kartenbildern bei Kartenanbietern.</li>
               <li>Kennungen für Push-Benachrichtigungen bei Admins eines Reviers.</li>
-              <li>Eine zufällige Kennung für die auf dem Gerät installierte App.</li>
+              <li>Eine zufällige Kennung für die auf dem Gerät installierte App, in der Android-App nur bei Admins.</li>
               <li>In der iOS-App: Absturzberichte und, nach Zustimmung, Daten zur Nutzung der App.</li>
               <li>Angaben aus Supportanfragen.</li>
             </ul>
@@ -192,10 +192,10 @@
 
           <section id="versionspruefung">
             <h2>13. Kennung der Installation und Versionsprüfung</h2>
-            <p>Firebase vergibt für die auf dem Gerät installierte App eine zufällige Kennung, die Kennung der Installation. Damit können die Firebase-Dienste die einzelnen installierten Apps unterscheiden. Es gibt sie in beiden Apps:</p>
+            <p>Firebase vergibt für die auf dem Gerät installierte App eine zufällige Kennung, die Kennung der Installation. Damit können die Firebase-Dienste die einzelnen installierten Apps unterscheiden. Es gibt sie in der iOS-App und, bei Admins, in der Android-App:</p>
             <ul>
               <li><strong>iOS-App:</strong> Sie wird zum Beispiel für Push-Benachrichtigungen, Absturzberichte und die Versionsprüfung verwendet. Die App meldet sie regelmäßig bei Google an. Dabei gehen auch Gerätemodell, Systemversion und die Tage, an denen die App benutzt wurde, an Google.</li>
-              <li><strong>Android-App:</strong> Sie wird für die Push-Benachrichtigungen an Admins verwendet (<a href="#push">Abschnitt 10</a>).</li>
+              <li><strong>Android-App:</strong> Sie entsteht erst, wenn ein Admin sein Konto auf dem Gerät nutzt, und wird für die Push-Benachrichtigungen an Admins verwendet (<a href="#push">Abschnitt 10</a>).</li>
             </ul>
             <p>Das Löschen des Nutzerkontos löscht die Kennung bei Google nicht, weder bei der iOS-App noch bei der Android-App. Laut Google wird eine Kennung nach 270 Tagen ohne Nutzung gelöscht. Für das Entfernen der zugehörigen Daten nach einer Löschung nennt Google 180 Tage.</p>
             <p>Beim Öffnen prüft die iOS-App, ob ein Update nötig ist. Dafür fragt sie über Firebase Remote Config von Google ab, welche App-Version mindestens installiert sein muss. Gesendet werden die Kennung der Installation, App-Version, Systemversion, Sprache, Land und Zeitzone. Das Land stammt aus den Geräteeinstellungen. Nach der Zustimmung zur Nutzungsstatistik kann laut Google der Zeitpunkt des ersten Starts dazukommen. Erneut fragt sie in der Regel frühestens nach 12 Stunden bei Google nach, nach einem Update oder einer Änderung der Gerätesprache auch früher. Ist die installierte Version zu alt, fordert die App beim Start zum Update auf und lässt sich bis dahin nicht weiter nutzen.</p>
@@ -244,9 +244,9 @@
               <li>Das Anmeldekonto, das Profil und die eigenen Mitgliedsanfragen werden gelöscht. Google entfernt Anmeldedaten nach eigenen Angaben innerhalb von 180 Tagen auch aus Sicherungen; IP-Adressen aus der Anmeldung speichert Google einige Wochen.</li>
               <li>Kirrungen, Logbuch und Aufzeichnungen über Änderungen bleiben für das Revier gespeichert, solange es besteht. Name und Nutzerkennung bleiben in früheren Einträgen stehen. Die Nutzerkennung bleibt außerdem beim Revier gespeichert, wenn die Person es angelegt hat, und in Mitgliedsanfragen anderer, über die sie als Admin entschieden hat.</li>
               <li>Löscht ein Admin, der allein im Revier ist, Revier und Konto, werden auch das Revier, seine Kirrungen, das Logbuch und die Aufzeichnungen über Änderungen gelöscht. Es bleibt ein Eintrag mit dem Revier-Code und dem Zeitpunkt der Löschung. Offene Mitgliedsanfragen anderer werden abgelehnt. Sie bleiben mit der Nutzerkennung des Admins gespeichert, der das Revier gelöscht hat, früher entschiedene mit der Kennung des Admins, der über sie entschieden hat.</li>
-              <li>Auf dem Gerät entfernt die App die Offline-Daten des Kontos und den gemerkten Kartenausschnitt. Der Zwischenspeicher für Serverdaten bleibt, bis die App vom Gerät gelöscht wird. Wird das Konto per E-Mail gelöscht, entfernt die App auf dem Gerät nichts.</li>
+              <li>Auf dem Gerät entfernt die App die Offline-Daten des Kontos und den gemerkten Kartenausschnitt. Der Zwischenspeicher für Serverdaten bleibt, bis die App vom Gerät gelöscht wird. Wird das Konto per E-Mail gelöscht, bleiben diese Daten auf dem Gerät.</li>
               <li>In den Protokollen der Server (<a href="#firebase">Abschnitt 14</a>) steht die Nutzerkennung noch bis zu 30 Tage.</li>
-              <li>Absturzberichte und Nutzungsstatistik der iOS-App und die Kennung der Installation, die es in beiden Apps gibt, werden dadurch bei Google nicht gelöscht. Für sie gelten die Angaben in <a href="#absturzberichte">Abschnitt 11</a> bis <a href="#versionspruefung">Abschnitt 13</a>.</li>
+              <li>Absturzberichte und Nutzungsstatistik der iOS-App und die Kennung der Installation werden dadurch bei Google nicht gelöscht. Für sie gelten die Angaben in <a href="#absturzberichte">Abschnitt 11</a> bis <a href="#versionspruefung">Abschnitt 13</a>.</li>
             </ul>
             <p>Wie ein Konto gelöscht wird, in der App oder per E-Mail, und welche Daten danach erhalten bleiben, steht unter <a href="konto-loeschen.html">Konto löschen</a>.</p>
           </section>
