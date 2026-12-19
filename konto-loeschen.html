@@ -4,11 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Konto löschen | RevierHege</title>
-    <meta name="description" content="So wird ein Konto für die App RevierHege gelöscht, in der App oder per E-Mail, und welche Daten danach erhalten bleiben.">
+    <meta name="description" content="Hier steht, wie ein Konto für die App RevierHege in der App oder per E-Mail gelöscht wird und welche Daten danach erhalten bleiben.">
     <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#102a21">
     <link rel="icon" type="image/png" href="assets/images/revierhege-icon.png">
-    <link rel="stylesheet" href="assets/styles.css?v=20260826-1">
+    <link rel="stylesheet" href="assets/styles.css?v=20261210-1">
     <script src="assets/site.js" defer></script>
   </head>
   <body>
@@ -25,47 +25,98 @@
       <header class="legal-hero">
         <p class="eyebrow">Konto · Mobile App</p>
         <h1>RevierHege-Konto löschen</h1>
-        <p>So wird ein Konto für die iOS-App und die Android-Beta gelöscht, und welche Daten danach erhalten bleiben.</p>
+        <p>Hier steht, wie ein Konto für die iOS-App und die Android-Beta gelöscht wird und welche Daten danach erhalten bleiben.</p>
       </header>
       <div class="legal-main">
         <article class="legal-content">
           <a class="legal-back" href="index.html">← Zur RevierHege-Startseite</a>
-          <p class="legal-notice"><strong>Stand: 17. Oktober 2026.</strong> Die Angaben beschreiben die iOS-App und die Android-Beta in ihrer aktuellen Fassung.</p>
+          <p class="legal-notice"><strong>Stand: Dezember 2026.</strong> Die Angaben beschreiben die iOS-App ab Build 23 und die Android-Beta ab Version 1.0.12 (13).</p>
 
-          <section>
+          <ul>
+            <li><a href="#in-der-app">1. In der App</a></li>
+            <li><a href="#admins">2. Admins</a></li>
+            <li><a href="#ohne-konto">3. Ohne Konto ausprobieren</a></li>
+            <li><a href="#per-e-mail">4. Per E-Mail</a></li>
+            <li><a href="#was-geloescht-wird">5. Was gelöscht wird</a></li>
+            <li><a href="#was-bleibt">6. Was erhalten bleibt</a></li>
+            <li><a href="#geraet">7. Daten auf dem Gerät</a></li>
+            <li><a href="#apple-google">8. Apple und Google</a></li>
+            <li><a href="#weitere-rechte">9. Weitere Rechte</a></li>
+          </ul>
+
+          <section id="in-der-app">
             <h2>1. In der App</h2>
-            <p>Mitglieder eines Reviers löschen ihr Konto im Profil über „Konto löschen“. Die Android-App fragt dafür vorher das Passwort ab.</p>
-            <p>Wer noch auf die Freigabe durch den Admin wartet, findet auf dem Wartebildschirm „Anfrage abbrechen &amp; Konto löschen“ (iOS) beziehungsweise „Anfrage zurückziehen und Konto löschen“ (Android).</p>
-            <p>Für die Löschung braucht die App eine Internetverbindung. Auf Android dürfen außerdem keine Änderungen mehr auf ihre Übertragung warten.</p>
-          </section>
-
-          <section>
-            <h2>2. Per E-Mail, auch für Admins</h2>
-            <p>Admins können ihr Konto in der App derzeit nicht löschen, weil das Revier an ihrem Konto hängt. Sie und alle, die die App nicht mehr installiert haben, beantragen die Löschung per E-Mail an <a href="mailto:dominik.baki@byteundhandwerk.de?subject=RevierHege%3A%20Konto%20l%C3%B6schen">dominik.baki@byteundhandwerk.de</a>, Betreff „RevierHege: Konto löschen“, mit der E-Mail-Adresse, unter der das Konto angelegt wurde.</p>
-            <p>Bei einem Admin-Konto wird vorher geklärt, ob jemand das Revier übernimmt. Die Löschung wird per E-Mail bestätigt.</p>
-          </section>
-
-          <section>
-            <h2>3. Was gelöscht wird</h2>
+            <p>Öffne dein Profil und tippe auf „Konto löschen“. Auch in diesen Ansichten findest du einen Knopf dafür:</p>
             <ul>
-              <li>das Profil mit Name, E-Mail-Adresse, Rolle und Revierzuordnung, bei Admins einschließlich der Kennung für Push-Benachrichtigungen,</li>
-              <li>offene Mitgliedsanfragen,</li>
-              <li>das Anmeldekonto bei Firebase Authentication.</li>
+              <li>„Registrierung abschließen“ und „E-Mail bestätigen“, jeweils unter „Abmelden“: Dort besteht noch kein Profil.</li>
+              <li>„Nicht mehr Mitglied“, „Anfrage abgelehnt“ und „Revier gelöscht“: Dort besteht ein Profil, aber kein Zugang zum Revier.</li>
+              <li>Auf dem Wartebildschirm, solange die Freigabe durch den Admin aussteht, heißt der Knopf anders: „Anfrage zurückziehen und Konto löschen“, in beiden Apps.</li>
+            </ul>
+            <p>Vor dem Löschen meldest du dich noch einmal an. Welcher Weg gilt, hängt vom Konto ab: Ist Apple mit dem Konto verbunden, bestätigst du mit Apple, auch wenn Google ebenfalls verbunden ist. Ist nur Google verbunden, bestätigst du mit Google. Ist keines von beiden verbunden, gibst du dein Passwort ein. Das gilt auch für Admins. Meldest du dich mit einem anderen Apple- oder Google-Konto an, wird nichts gelöscht.</p>
+            <p>Für die Löschung braucht die App eine Internetverbindung. Außerdem dürfen auf dem Gerät keine Änderungen mehr auf ihre Übertragung warten; die App weist darauf hin.</p>
+          </section>
+
+          <section id="admins">
+            <h2>2. Admins</h2>
+            <p>Wer ein Revier verwaltet, wird bei „Konto löschen“ je nach Lage gefragt:</p>
+            <ul>
+              <li>Gibt es freigegebene Mitglieder, also freigegebene Personen ohne Admin-Rolle, auch wenn es weitere Admins gibt: Du wählst unter „Nachfolger wählen“ eines dieser Mitglieder aus. Danach meldest du dich wie in Abschnitt <a href="#in-der-app">1</a> noch einmal an. Erst nach dieser Anmeldung übergibt die App das Revier an das gewählte Mitglied, das dann Admin ist, und löscht dein Konto. Brichst du die Anmeldung ab, wird nichts übergeben.</li>
+              <li>Gibt es keine freigegebenen Mitglieder ohne Admin-Rolle, aber weitere Admins: Es kommt die normale Rückfrage wie bei einem Mitglied. Dein Konto wird gelöscht, und das Revier bleibt.</li>
+              <li>Bist du allein im Revier: Die App fragt „Revier und Konto löschen?“. Zur Bestätigung gibst du den Namen des Reviers ein.</li>
             </ul>
           </section>
 
-          <section>
-            <h2>4. Was erhalten bleibt</h2>
-            <p>Das Revier, seine Kirrungen und das Logbuch bleiben für die übrigen Mitglieder bestehen. Einträge im Logbuch zeigen weiter den Namen, unter dem sie angelegt wurden; Protokolle über Änderungen behalten die Nutzerkennung. Diese Daten bleiben gespeichert, solange das Revier besteht. Das dient der gemeinsamen Dokumentation im Revier (siehe <a href="app-datenschutz.html">Datenschutzhinweise der App</a>).</p>
+          <section id="ohne-konto">
+            <h2>3. Ohne Konto ausprobieren</h2>
+            <p>Beim Ausprobieren legt die App kein Konto für dich an. Das Beispielrevier liegt auf deinem Gerät. Wenn du RevierHege nur so ausprobiert hast, brauchst du kein Konto zu löschen.</p>
           </section>
 
-          <section>
-            <h2>5. Daten auf dem Gerät</h2>
-            <p>Für die Nutzung ohne Netz legt die App Daten auf dem Gerät ab. Sie werden entfernt, wenn die App vom Gerät gelöscht wird.</p>
+          <section id="per-e-mail">
+            <h2>4. Per E-Mail</h2>
+            <p>Du kannst die Löschung auch per E-Mail beantragen, wenn du die App nicht mehr installiert hast oder das Löschen in der App nicht klappt.</p>
+            <ol>
+              <li>Schreib mir an <a href="mailto:dominik.baki@byteundhandwerk.de?subject=RevierHege%3A%20Konto%20l%C3%B6schen">dominik.baki@byteundhandwerk.de</a> mit dem Betreff „RevierHege: Konto löschen“.</li>
+              <li>Nenne in der Nachricht die E-Mail-Adresse deines RevierHege-Kontos. Das ist eine Angabe im Text.</li>
+              <li>Hast du dich mit Apple angemeldet und deine E-Mail-Adresse verborgen, nenne als Angabe die Weiterleitungsadresse von Apple. Sie endet auf „privaterelay.appleid.com“ oder „private.icloud.com“. Wo sie steht, beschreibt Apple in der <a href="https://support.apple.com/de-de/105078" target="_blank" rel="noopener noreferrer">Hilfe zu ‚E-Mail-Adresse verbergen‘</a>.</li>
+            </ol>
+            <p>Bei einem Admin-Konto kläre ich vorher, ob jemand das Revier übernimmt. Bevor ich lösche, schreibe ich an die E-Mail-Adresse deines Kontos und lösche erst nach deiner Antwort. Die Löschung bestätige ich per E-Mail. Bei diesem Weg kann ich die Verbindung zu Apple oder Google nicht trennen. Du entfernst sie dann selbst, siehe Abschnitt <a href="#apple-google">8</a>.</p>
           </section>
 
-          <section>
-            <h2>6. Weitere Rechte</h2>
+          <section id="was-geloescht-wird">
+            <h2>5. Was gelöscht wird</h2>
+            <p>Wenn du dein Konto in der App löschst, wird zuerst dein Zugang zu RevierHege gelöscht. Danach werden diese Daten vom Server entfernt:</p>
+            <ul>
+              <li>das Profil mit Name, E-Mail-Adresse, Rolle und Revierzuordnung, bei Admins einschließlich der Kennung für Push-Benachrichtigungen, über die dein Gerät Meldungen zu neuen Beitrittsanfragen bekommt,</li>
+              <li>deine Beitrittsanfragen.</li>
+            </ul>
+            <p>Löschst du als einziger Admin und allein im Revier („Revier und Konto löschen“), werden außerdem das Revier, alle Kirrungen mit Verlauf und die zugehörigen Bestätigungen gelöscht. Offene Beitrittsanfragen anderer werden abgelehnt; diese Anfragen bleiben als abgelehnt gespeichert, mit deiner Nutzerkennung als Bearbeiter. Außerdem bleibt ein Eintrag mit der Kennung des Reviers und dem Zeitpunkt der Löschung, damit niemand die Kennung neu anlegen kann.</p>
+          </section>
+
+          <section id="was-bleibt">
+            <h2>6. Was erhalten bleibt</h2>
+            <p>Löschst du als Mitglied oder als Admin, der das Revier übergibt oder mit weiteren Admins verlässt, bleiben das Revier, seine Kirrungen und das Logbuch für die übrigen Mitglieder bestehen. Einträge im Logbuch zeigen weiter den Namen, unter dem sie angelegt wurden; Protokolle über Änderungen behalten die Nutzerkennung. Diese Daten bleiben gespeichert, solange das Revier besteht. Das dient der gemeinsamen Dokumentation im Revier (siehe <a href="app-datenschutz.html">Datenschutzhinweise der App</a>).</p>
+          </section>
+
+          <section id="geraet">
+            <h2>7. Daten auf dem Gerät</h2>
+            <p>Wenn du dein Konto in der App löschst, entfernt die App danach die Offline-Daten dieses Kontos vom Gerät und vergisst den gemerkten Kartenausschnitt. Den Zwischenspeicher für Serverdaten auf dem Gerät leert die App derzeit nicht. Er verschwindet, wenn du die App vom Gerät löschst. Hast du die Löschung per E-Mail beantragt, entfernt die App nichts; lösche dann die App vom Gerät.</p>
+          </section>
+
+          <section id="apple-google">
+            <h2>8. Apple und Google</h2>
+            <p>Bei einem Konto mit Apple widerruft die App den Zugang bei Apple, bevor sie das Konto löscht. Gelingt das nicht, wird nichts gelöscht, und du kannst es erneut versuchen. Das gilt nur für die Löschung in der App. Hast du die Löschung per E-Mail beantragt, bleibt eine Verbindung zu Apple bestehen, bis du sie selbst entfernst. Das geht laut Apple in der <a href="https://support.apple.com/de-de/102571" target="_blank" rel="noopener noreferrer">Hilfe zu ‚Mit Apple anmelden‘</a>.</p>
+            <p>Bei Google kann RevierHege nach der Löschung weiter in den Einstellungen deines Google-Kontos stehen:</p>
+            <ul>
+              <li>wenn du in der Android-App löschst, denn sie trennt die Verbindung derzeit nicht,</li>
+              <li>wenn du in der iOS-App mit Google bestätigst und das Trennen nicht gelingt: Die App versucht es höchstens 10 Sekunden lang, ein Fehler bleibt ohne Hinweis,</li>
+              <li>wenn dein Konto mit Apple und mit Google verbunden war und du die Löschung mit Apple bestätigt hast, auf beiden Systemen,</li>
+              <li>wenn du die Löschung per E-Mail beantragt hast.</li>
+            </ul>
+            <p>In diesen Fällen prüfst du das selbst. Wie du die Verbindung dort entfernst, beschreibt Google in der <a href="https://support.google.com/accounts/answer/13533235" target="_blank" rel="noopener noreferrer">Hilfe zu verknüpften Apps</a>.</p>
+          </section>
+
+          <section id="weitere-rechte">
+            <h2>9. Weitere Rechte</h2>
             <p>Die Rechte auf Auskunft, Berichtigung, Löschung und Widerspruch beschreiben die <a href="app-datenschutz.html">Datenschutzhinweise der App</a>.</p>
           </section>
         </article>
