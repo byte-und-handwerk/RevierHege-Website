@@ -1110,6 +1110,29 @@ blockquote {
   padding-left: 20px;
 }
 
+.legal-content li + li {
+  margin-top: 0.5em;
+}
+
+.legal-toc {
+  margin: 0 0 8px;
+}
+
+.legal-toc-title {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-weight: 760;
+}
+
+.legal-toc li + li {
+  margin-top: 0;
+}
+
+.legal-toc li {
+  padding: 4px 0;
+  line-height: 1.5;
+}
+
 .legal-back {
   display: inline-block;
   margin-bottom: 38px;
