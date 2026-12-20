@@ -1124,6 +1124,10 @@ blockquote {
   font-weight: 760;
 }
 
+.legal-content .legal-toc-title {
+  color: var(--ink);
+}
+
 .legal-toc li + li {
   margin-top: 0;
 }

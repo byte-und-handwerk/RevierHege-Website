@@ -8,7 +8,7 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#102a21">
     <link rel="icon" type="image/png" href="assets/images/revierhege-icon.png">
-    <link rel="stylesheet" href="assets/styles.css?v=20261219-1">
+    <link rel="stylesheet" href="assets/styles.css?v=20261219-2">
     <script src="assets/site.js" defer></script>
   </head>
   <body>
@@ -77,9 +77,10 @@
               <li>Kennungen für Push-Benachrichtigungen bei Admins eines Reviers.</li>
               <li>Eine zufällige Kennung für die auf dem Gerät installierte App, in der Android-App in der Regel nur bei Admins.</li>
               <li>In der iOS-App: Absturzberichte und, nach Zustimmung, Daten zur Nutzung der App.</li>
+              <li>Bei der Android-App: Daten zu Abstürzen und, bei Testversionen, zur Nutzung, die RevierHege über Google Play erhalten kann (<a href="#absturzberichte">Abschnitt 11</a> und <a href="#nutzungsstatistik">Abschnitt 12</a>).</li>
               <li>Angaben aus Supportanfragen.</li>
             </ul>
-            <p>Die Verarbeitung dient der Bereitstellung der App, der Anmeldung, der geregelten Zusammenarbeit innerhalb einer Reviergruppe, der Synchronisation von Revierdaten, der Sicherheit sowie der Bearbeitung von Supportanfragen. In der iOS-App dient sie außerdem der Suche nach Fehlern, der Prüfung, ob ein Update nötig ist, und, nach Zustimmung, der Auswertung der Nutzung. <a href="#beispielrevier">Abschnitt 4</a> bis <a href="#support">Abschnitt 16</a> beschreiben die einzelnen Vorgänge.</p>
+            <p>Die Verarbeitung dient der Bereitstellung der App, der Anmeldung, der geregelten Zusammenarbeit innerhalb einer Reviergruppe, der Synchronisation von Revierdaten, der Sicherheit sowie der Bearbeitung von Supportanfragen. In der iOS-App dient sie außerdem der Suche nach Fehlern, der Prüfung, ob ein Update nötig ist, und, nach Zustimmung, der Auswertung der Nutzung. Daten zur Android-App aus Google Play dienen der Suche nach Fehlern und der Verbesserung der App. <a href="#beispielrevier">Abschnitt 4</a> bis <a href="#support">Abschnitt 16</a> beschreiben die einzelnen Vorgänge.</p>
             <p>Bei jeder Verbindung zu einem der genannten Onlinedienste wird technisch bedingt die IP-Adresse übertragen. Das ist die Adresse, unter der das Gerät oder sein Netzwerk im Internet erreichbar ist.</p>
           </section>
 
@@ -180,6 +181,8 @@
             <p>RevierHege gibt den Berichten keine Namen, E-Mail-Adressen oder Nutzerkennungen mit. Es ist nicht ausgeschlossen, dass eine Fehlermeldung die Kennung eines Kontos oder Reviers enthält.</p>
             <p>Absturzberichte und Meldungen zur Fehlersuche lassen sich mit dem Schalter „Absturzberichte senden“ ausschalten. Er steht unter „Einstellungen“ im Profil, vor der Freigabe auf der Warteseite und ohne Konto im Beispielrevier. Er gilt für das jeweilige Gerät. Laut Firebase wirkt die Änderung vollständig ab dem nächsten Start der App. Spätestens dann verwirft die App Berichte, die noch nicht gesendet sind. Nach einer Neuinstallation ist der Schalter wieder eingeschaltet.</p>
             <p>Google speichert Absturzberichte und die zugehörigen Kennungen nach eigenen Angaben 90 Tage und beginnt danach mit der Löschung.</p>
+            <p>Bei Testversionen über TestFlight erfasst auch Apple Abstürze, selbst wenn der Schalter aus ist. Mehr dazu steht in <a href="datenschutz.html#betatest">Abschnitt 5 der Datenschutzhinweise der Website</a>.</p>
+            <p>Daten zu Abstürzen der Android-App kann RevierHege über Google Play erhalten. Sie stammen laut Google von Geräten, deren Nutzer dem automatischen Senden von Nutzungs- und Diagnosedaten zugestimmt haben. Google stellt sie nach eigenen Angaben 90 Tage in der Play Console, der Verwaltung von Google Play für Entwickler, und drei Jahre über eine Schnittstelle bereit. Der Schalter „Absturzberichte senden“ gilt nur für die iOS-App.</p>
           </section>
 
           <section id="nutzungsstatistik">
@@ -188,6 +191,7 @@
             <p>Nach der Zustimmung erfasst Google nach eigenen Angaben unter anderem, wann die App zum ersten Mal gestartet wurde, wann und wie lange sie genutzt wird, welche Ansichten geöffnet werden, Updates der App und des Betriebssystems, Abstürze sowie Push-Benachrichtigungen, die bei geöffneter App eingehen oder geöffnet werden. Dazu kommen App-Version, Gerätemodell, Systemversion, Sprache, eine eigene zufällige Kennung für die Statistik und die ungefähre Region bis zur Stadt. Die Region leitet Google aus der IP-Adresse ab. Bei Nutzern in der EU verwirft Google die IP-Adresse nach eigenen Angaben danach. Name, E-Mail-Adresse, Revier und Kirrungen sendet RevierHege dabei nicht mit, auch keine Nutzerkennung. Die Kennung des Geräts für personalisierte Werbung verwendet RevierHege nicht. Einwilligungen für Werbezwecke sind ausgeschaltet.</p>
             <p>Die Zustimmung lässt sich jederzeit mit dem Schalter „Nutzungsdaten senden“ zurücknehmen. Er steht an derselben Stelle wie der Schalter für Absturzberichte (<a href="#absturzberichte">Abschnitt 11</a>) und gilt ebenfalls für das jeweilige Gerät. Die App erfasst dann keine weiteren Statistikdaten, löscht die Statistikdaten auf dem Gerät und verwirft die bisherige Kennung für die Statistik.</p>
             <p>Bereits gesendete Daten bleiben zunächst bei Google. Für Daten über einzelne Nutzer und einzelne Vorgänge in der App ist die Aufbewahrung dort auf 2 Monate eingestellt. Abgelaufene Daten löscht Google einmal im Monat. Zusammengefasste Standardberichte über die Nutzung der App sind laut Google von dieser Frist ausgenommen.</p>
+            <p>Bei Testversionen über TestFlight erfasst Apple Absturz- und Nutzungsdaten unabhängig von beiden Schaltern, siehe <a href="datenschutz.html#betatest">Abschnitt 5 der Datenschutzhinweise der Website</a>. Auch bei Testversionen über Google Play werden laut Google Geräteinformationen und Angaben zur Nutzung erhoben und mit RevierHege geteilt.</p>
           </section>
 
           <section id="versionspruefung">
@@ -247,6 +251,7 @@
               <li>Auf dem Gerät entfernt die App die Offline-Daten des Kontos und den gemerkten Kartenausschnitt. Der Zwischenspeicher für Serverdaten bleibt, bis die App vom Gerät gelöscht wird. Wird das Konto per E-Mail gelöscht, bleiben auch die Offline-Daten und der Kartenausschnitt auf dem Gerät.</li>
               <li>In den Protokollen der Server (<a href="#firebase">Abschnitt 14</a>) steht die Nutzerkennung noch bis zu 30 Tage.</li>
               <li>Absturzberichte und Nutzungsstatistik der iOS-App und die Kennung der Installation werden dadurch bei Google nicht gelöscht. Für sie gelten die Angaben in <a href="#absturzberichte">Abschnitt 11</a> bis <a href="#versionspruefung">Abschnitt 13</a>.</li>
+              <li>Eine Teilnahme am Betatest endet dadurch nicht, und schon übermittelte Testdaten bleiben zunächst bestehen (<a href="datenschutz.html#betatest">Abschnitt 5 der Datenschutzhinweise der Website</a>).</li>
             </ul>
             <p>Wie ein Konto gelöscht wird, in der App oder per E-Mail, und welche Daten danach erhalten bleiben, steht unter <a href="konto-loeschen.html">Konto löschen</a>.</p>
           </section>
